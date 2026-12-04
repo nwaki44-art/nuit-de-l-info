@@ -1,0 +1,12 @@
+[
+ {"capability":"code","source":"React SPA + Express (AI Studio/Replit)","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"schema","source":"Firestore explorers/{uid}","outcome":"migrate to Cloud table explorers","status":"done","next_action":"none"},
+ {"capability":"records","source":"Firestore explorers","outcome":"migrate","status":"pending","next_action":"user exports explorers collection as JSON"},
+ {"capability":"auth identities","source":"Firebase Google sign-in","outcome":"Lovable Cloud Google sign-in","status":"implemented","next_action":"returning users sign in with same Google account; old progress needs records export"},
+ {"capability":"authorization","source":"firestore.rules owner-only","outcome":"RLS owner-only","status":"done","next_action":"none"},
+ {"capability":"assets","source":"src/assets/images","outcome":"CDN assets; 2 source images were empty and use substitutes","status":"done","next_action":"none"},
+ {"capability":"AI: Groq assistant","source":"GROQ_API_KEY","outcome":"preserved","status":"pending","next_action":"add GROQ_API_KEY secret"},
+ {"capability":"AI: Gemini business/research/image/video/review","source":"GEMINI_API_KEY","outcome":"preserved","status":"pending","next_action":"add GEMINI_API_KEY secret"},
+ {"capability":"public endpoints","source":"/api/*","outcome":"same paths via catch-all server route","status":"done","next_action":"none"},
+ {"capability":"admin/contacts/challenges store","source":"browser localStorage","outcome":"kept as-is","status":"done","next_action":"none"}
+]
